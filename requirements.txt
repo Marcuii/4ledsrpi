@@ -1,0 +1,29 @@
+# ========================================
+# Python Dependencies for IoT LED Project
+# ========================================
+# Install all dependencies with: pip install -r requirements.txt
+# Or in virtual environment: source bonus.venv/bin/activate && pip install -r requirements.txt
+
+# Blynk Library - For connecting to Blynk IoT platform
+# Used in: blynk_control_RPI.py, blynk_control_VH.py
+blynklib==0.2.6
+blynk-library-python==0.2.0
+
+# Adafruit IO Client - For syncing data to Adafruit IO cloud
+# Used in: adafruit_monitor.py
+adafruit-io==2.8.0
+# Required for adafruit-io installation
+wheel==0.42.0
+setuptools==68.1.2
+
+# RPi.GPIO - For controlling Raspberry Pi GPIO pins
+# Used in: blynk_control_RPI.py
+# Note: This only works on actual Raspberry Pi hardware
+# If you're testing on a laptop/desktop, this will fail (which is okay for VH version)
+RPi.GPIO==0.7.1
+
+# Additional dependencies (automatically installed with above packages)
+# - requests (HTTP library)
+# - certifi (SSL certificates)
+# - urllib3 (HTTP client)
+# - paho-mqtt (MQTT protocol for Adafruit IO)
